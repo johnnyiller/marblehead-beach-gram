@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,50,&H00FFFFFF,&H00FFFFFF,&H80153046,&H90153046,-1,0,0,0,100,100,0,0,3,4,1,8,92,92,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:02.31,Default,,0,0,0,,A bright little December beach\Nday
+Dialogue: 0,0:00:02.31,0:00:03.29,Default,,0,0,0,,for Marblehead.
+Dialogue: 0,0:00:03.81,0:00:06.75,Default,,0,0,0,,Saturday December 5th, Preston\NBeach looks
+Dialogue: 0,0:00:06.75,0:00:08.85,Default,,0,0,0,,sweetest from 12:00 PM to 4:00
+Dialogue: 0,0:00:08.85,0:00:12.21,Default,,0,0,0,,PM, with sun, around 58\Ndegrees,
+Dialogue: 0,0:00:12.51,0:00:14.23,Default,,0,0,0,,and wind at 9 mph.
+Dialogue: 0,0:00:15.17,0:00:16.61,Default,,0,0,0,,It’s a nice setup for a
+Dialogue: 0,0:00:16.61,0:00:19.37,Default,,0,0,0,,low-tide walk and tide pools,\Nwith
+Dialogue: 0,0:00:19.37,0:00:21.55,Default,,0,0,0,,low tide at 2:41 PM.
+Dialogue: 0,0:00:22.25,0:00:24.77,Default,,0,0,0,,High tides are 8:21 AM and
+Dialogue: 0,0:00:24.77,0:00:27.75,Default,,0,0,0,,8:56 PM, with the other low
+Dialogue: 0,0:00:27.75,0:00:29.29,Default,,0,0,0,,at 1:57 AM.
+Dialogue: 0,0:00:30.25,0:00:30.95,Default,,0,0,0,,Paddleboarders,
+Dialogue: 0,0:00:31.55,0:00:32.81,Default,,0,0,0,,just a gentle heads up:
+Dialogue: 0,0:00:33.51,0:00:35.58,Default,,0,0,0,,wind may reach 13 mph.
