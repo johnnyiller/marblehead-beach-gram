@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,50,&H00FFFFFF,&H00FFFFFF,&H80153046,&H90153046,-1,0,0,0,100,100,0,0,3,4,1,8,92,92,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:02.69,Default,,0,0,0,,Marblehead, Saturday December\N12th is
+Dialogue: 0,0:00:02.69,0:00:04.25,Default,,0,0,0,,looking like a bright little\Nbundle-up
+Dialogue: 0,0:00:04.25,0:00:04.95,Default,,0,0,0,,beach morning.
+Dialogue: 0,0:00:05.59,0:00:07.01,Default,,0,0,0,,Preston Beach has the sweet\Nspot
+Dialogue: 0,0:00:07.01,0:00:08.65,Default,,0,0,0,,from 6:00 AM to 8:00 AM,
+Dialogue: 0,0:00:09.09,0:00:11.37,Default,,0,0,0,,right around the 6:45 AM low
+Dialogue: 0,0:00:11.37,0:00:13.51,Default,,0,0,0,,tide—good timing for a\Nlow-tide walk
+Dialogue: 0,0:00:13.51,0:00:14.47,Default,,0,0,0,,and a peek at the tide
+Dialogue: 0,0:00:14.47,0:00:15.17,Default,,0,0,0,,pools.
+Dialogue: 0,0:00:15.45,0:00:17.75,Default,,0,0,0,,It’ll be sunny, around 37\Ndegrees,
+Dialogue: 0,0:00:17.89,0:00:19.59,Default,,0,0,0,,with wind at 12 miles per
+Dialogue: 0,0:00:19.59,0:00:20.29,Default,,0,0,0,,hour.
+Dialogue: 0,0:00:20.35,0:00:22.63,Default,,0,0,0,,High tides are 12:59 AM and
+Dialogue: 0,0:00:22.63,0:00:25.33,Default,,0,0,0,,12:58 PM; the other low is
+Dialogue: 0,0:00:25.33,0:00:26.60,Default,,0,0,0,,7:24 PM.
