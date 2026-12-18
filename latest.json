@@ -1,0 +1,632 @@
+{
+  "generated_at": "2026-12-18T09:13:39.528581-05:00",
+  "location_name": "Marblehead, MA",
+  "timezone": "America/New_York",
+  "latitude": 42.5051,
+  "longitude": -70.8578,
+  "noaa_station_id": "8442645",
+  "noaa_station_label": "Salem, Salem Harbor, MA",
+  "days_to_forecast": 5,
+  "caption_target_date": "2026-12-18",
+  "caption": "Marblehead, MA beach outlook for Fri Dec 18 🌊☀️\nBest window: 9:00 AM–1:00 PM at Preston.\nLow-tide walk / tide pools. Recommended tide: Low 11:44 AM · 1.2 ft.\nWeather: Sunny, Partly Cloudy, Mostly Clear; temps 36°F to 43°F; wind 8 mph; rain chance peaks near 11%.\nTides: High: 5:28 AM, 5:52 PM; Low: 11:44 AM.\n\nBuilt from NOAA tides + NWS hourly weather.\n#MarbleheadMA #NorthShoreMA #BeachWeather #TideWatch",
+  "asset_version": "20261218091339",
+  "latest_jpg": "latest.jpg",
+  "latest_png": "latest.png",
+  "dated_jpg": "assets/tidegram-2026-12-18-20261218091339.jpg",
+  "dated_png": "assets/tidegram-2026-12-18-20261218091339.png",
+  "latest_reel_jpg": "latest-reel.jpg",
+  "latest_reel_png": "latest-reel.png",
+  "dated_reel_jpg": "assets/tidegram-2026-12-18-20261218091339-reel.jpg",
+  "dated_reel_png": "assets/tidegram-2026-12-18-20261218091339-reel.png",
+  "recommendations": [
+    {
+      "date": "2026-12-18",
+      "day_label": "Fri Dec 18",
+      "start": "2026-12-18T09:00:00-05:00",
+      "end": "2026-12-18T13:00:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2026-12-18T11:44:00-05:00",
+      "tide_height_ft": 1.238,
+      "forecast": "Sunny",
+      "temperature_f": 42,
+      "wind_speed_text": "6 mph",
+      "precip_probability": 1,
+      "score": 119.5,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2026-12-18T09:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Sunny",
+          "precip_probability": 2,
+          "wind_speed_text": "5 mph"
+        },
+        {
+          "time": "2026-12-18T11:00:00-05:00",
+          "temperature_f": 40,
+          "forecast": "Sunny",
+          "precip_probability": 1,
+          "wind_speed_text": "6 mph"
+        },
+        {
+          "time": "2026-12-18T13:00:00-05:00",
+          "temperature_f": 43,
+          "forecast": "Sunny",
+          "precip_probability": 1,
+          "wind_speed_text": "7 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "High",
+          "time": "2026-12-18T05:28:00-05:00",
+          "height_ft": 8.639,
+          "display_label": "High 5:28 AM 8.6 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2026-12-18T11:44:00-05:00",
+          "height_ft": 1.238,
+          "display_label": "Low 11:44 AM 1.2 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-18T17:52:00-05:00",
+          "height_ft": 8.077,
+          "display_label": "High 5:52 PM 8.1 ft"
+        }
+      ],
+      "window_label": "9:00 AM–1:00 PM",
+      "tide_label_full": "Low 11:44 AM · 1.2 ft",
+      "daily_tides_label": "High: 5:28 AM, 5:52 PM; Low: 11:44 AM",
+      "weather": "42°F · Sunny · 6 mph · 1% rain"
+    },
+    {
+      "date": "2026-12-19",
+      "day_label": "Sat Dec 19",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T14:00:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2026-12-19T12:41:00-05:00",
+      "tide_height_ft": 0.813,
+      "forecast": "Mostly Sunny",
+      "temperature_f": 40,
+      "wind_speed_text": "7 mph",
+      "precip_probability": 0,
+      "score": 162.0,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2026-12-19T10:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "8 mph"
+        },
+        {
+          "time": "2026-12-19T12:00:00-05:00",
+          "temperature_f": 39,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "8 mph"
+        },
+        {
+          "time": "2026-12-19T14:00:00-05:00",
+          "temperature_f": 40,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2026-12-19T00:00:00-05:00",
+          "height_ft": 1.085,
+          "display_label": "Low 12:00 AM 1.1 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-19T06:20:00-05:00",
+          "height_ft": 9.052,
+          "display_label": "High 6:20 AM 9.1 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2026-12-19T12:41:00-05:00",
+          "height_ft": 0.813,
+          "display_label": "Low 12:41 PM 0.8 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-19T18:51:00-05:00",
+          "height_ft": 8.117,
+          "display_label": "High 6:51 PM 8.1 ft"
+        }
+      ],
+      "window_label": "10:00 AM–2:00 PM",
+      "tide_label_full": "Low 12:41 PM · 0.8 ft",
+      "daily_tides_label": "High: 6:20 AM, 6:51 PM; Low: 12:00 AM, 12:41 PM",
+      "weather": "40°F · Mostly Sunny · 7 mph"
+    },
+    {
+      "date": "2026-12-20",
+      "day_label": "Sun Dec 20",
+      "start": "2026-12-20T11:00:00-05:00",
+      "end": "2026-12-20T15:00:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2026-12-20T13:37:00-05:00",
+      "tide_height_ft": 0.302,
+      "forecast": "Sunny",
+      "temperature_f": 39,
+      "wind_speed_text": "6 mph",
+      "precip_probability": 2,
+      "score": 160.3,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2026-12-20T11:00:00-05:00",
+          "temperature_f": 35,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 3,
+          "wind_speed_text": "6 mph"
+        },
+        {
+          "time": "2026-12-20T13:00:00-05:00",
+          "temperature_f": 38,
+          "forecast": "Sunny",
+          "precip_probability": 2,
+          "wind_speed_text": "6 mph"
+        },
+        {
+          "time": "2026-12-20T15:00:00-05:00",
+          "temperature_f": 39,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 2,
+          "wind_speed_text": "5 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2026-12-20T00:52:00-05:00",
+          "height_ft": 1.024,
+          "display_label": "Low 12:52 AM 1.0 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-20T07:12:00-05:00",
+          "height_ft": 9.537,
+          "display_label": "High 7:12 AM 9.5 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2026-12-20T13:37:00-05:00",
+          "height_ft": 0.302,
+          "display_label": "Low 1:37 PM 0.3 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-20T19:48:00-05:00",
+          "height_ft": 8.267,
+          "display_label": "High 7:48 PM 8.3 ft"
+        }
+      ],
+      "window_label": "11:00 AM–3:00 PM",
+      "tide_label_full": "Low 1:37 PM · 0.3 ft",
+      "daily_tides_label": "High: 7:12 AM, 7:48 PM; Low: 12:52 AM, 1:37 PM",
+      "weather": "39°F · Sunny · 6 mph · 2% rain"
+    },
+    {
+      "date": "2026-12-21",
+      "day_label": "Mon Dec 21",
+      "start": "2026-12-21T12:00:00-05:00",
+      "end": "2026-12-21T16:00:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2026-12-21T14:33:00-05:00",
+      "tide_height_ft": -0.239,
+      "forecast": "Mostly Sunny",
+      "temperature_f": 45,
+      "wind_speed_text": "14 mph",
+      "precip_probability": 0,
+      "score": 117.8,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2026-12-21T12:00:00-05:00",
+          "temperature_f": 44,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 1,
+          "wind_speed_text": "14 mph"
+        },
+        {
+          "time": "2026-12-21T14:00:00-05:00",
+          "temperature_f": 45,
+          "forecast": "Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "14 mph"
+        },
+        {
+          "time": "2026-12-21T16:00:00-05:00",
+          "temperature_f": 44,
+          "forecast": "Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "12 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2026-12-21T01:45:00-05:00",
+          "height_ft": 0.87,
+          "display_label": "Low 1:45 AM 0.9 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-21T08:05:00-05:00",
+          "height_ft": 10.056,
+          "display_label": "High 8:05 AM 10.1 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2026-12-21T14:33:00-05:00",
+          "height_ft": -0.239,
+          "display_label": "Low 2:33 PM -0.2 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-21T20:45:00-05:00",
+          "height_ft": 8.498,
+          "display_label": "High 8:45 PM 8.5 ft"
+        }
+      ],
+      "window_label": "12:00 PM–4:00 PM",
+      "tide_label_full": "Low 2:33 PM · -0.2 ft",
+      "daily_tides_label": "High: 8:05 AM, 8:45 PM; Low: 1:45 AM, 2:33 PM",
+      "weather": "45°F · Mostly Sunny · 14 mph"
+    },
+    {
+      "date": "2026-12-22",
+      "day_label": "Tue Dec 22",
+      "start": "2026-12-22T07:30:00-05:00",
+      "end": "2026-12-22T10:00:00-05:00",
+      "beach_name": "Riverhead Beach",
+      "beach_short_name": "Riverhead",
+      "activity": "High-tide paddle board",
+      "tide_label": "High",
+      "tide_time": "2026-12-22T08:58:00-05:00",
+      "tide_height_ft": 10.566,
+      "forecast": "Mostly Sunny",
+      "temperature_f": 37,
+      "wind_speed_text": "7 mph",
+      "precip_probability": 0,
+      "score": 138.5,
+      "note": "Great high-tide paddleboarding spot across from Devereux. Skip it when the tide is low or the wind is up.",
+      "hourly_snapshots": [
+        {
+          "time": "2026-12-22T07:00:00-05:00",
+          "temperature_f": 33,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        },
+        {
+          "time": "2026-12-22T09:00:00-05:00",
+          "temperature_f": 37,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        },
+        {
+          "time": "2026-12-22T10:00:00-05:00",
+          "temperature_f": 39,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2026-12-22T02:38:00-05:00",
+          "height_ft": 0.635,
+          "display_label": "Low 2:38 AM 0.6 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-22T08:58:00-05:00",
+          "height_ft": 10.566,
+          "display_label": "High 8:58 AM 10.6 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2026-12-22T15:27:00-05:00",
+          "height_ft": -0.751,
+          "display_label": "Low 3:27 PM -0.8 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-22T21:40:00-05:00",
+          "height_ft": 8.778,
+          "display_label": "High 9:40 PM 8.8 ft"
+        }
+      ],
+      "window_label": "7:30 AM–10:00 AM",
+      "tide_label_full": "High 8:58 AM · 10.6 ft",
+      "daily_tides_label": "High: 8:58 AM, 9:40 PM; Low: 2:38 AM, 3:27 PM",
+      "weather": "37°F · Mostly Sunny · 7 mph"
+    },
+    {
+      "date": "2026-12-23",
+      "day_label": "Wed Dec 23",
+      "start": "2026-12-23T15:30:00-05:00",
+      "end": "2026-12-23T19:30:00-05:00",
+      "beach_name": "Devereux Picnic Shelter",
+      "beach_short_name": "Picnic Shelter",
+      "activity": "Sit under the Picnic Shelter",
+      "tide_label": "Low",
+      "tide_time": "2026-12-23T16:20:00-05:00",
+      "tide_height_ft": -1.18,
+      "forecast": "Chance Light Rain",
+      "temperature_f": 57,
+      "wind_speed_text": "12 mph",
+      "precip_probability": 26,
+      "score": 168.0,
+      "note": "Rainy or threatening weather day: the only sensible beach move is sitting under the Picnic Shelter.",
+      "hourly_snapshots": [
+        {
+          "time": "2026-12-23T15:00:00-05:00",
+          "temperature_f": 58,
+          "forecast": "Slight Chance Light Rain",
+          "precip_probability": 21,
+          "wind_speed_text": "12 mph"
+        },
+        {
+          "time": "2026-12-23T17:00:00-05:00",
+          "temperature_f": 57,
+          "forecast": "Chance Light Rain",
+          "precip_probability": 26,
+          "wind_speed_text": "12 mph"
+        },
+        {
+          "time": "2026-12-23T19:00:00-05:00",
+          "temperature_f": 55,
+          "forecast": "Chance Light Rain",
+          "precip_probability": 26,
+          "wind_speed_text": "13 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2026-12-23T03:32:00-05:00",
+          "height_ft": 0.349,
+          "display_label": "Low 3:32 AM 0.3 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-23T09:51:00-05:00",
+          "height_ft": 11.016,
+          "display_label": "High 9:51 AM 11.0 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2026-12-23T16:20:00-05:00",
+          "height_ft": -1.18,
+          "display_label": "Low 4:20 PM -1.2 ft"
+        },
+        {
+          "label": "High",
+          "time": "2026-12-23T22:34:00-05:00",
+          "height_ft": 9.074,
+          "display_label": "High 10:34 PM 9.1 ft"
+        }
+      ],
+      "window_label": "3:30 PM–7:30 PM",
+      "tide_label_full": "Low 4:20 PM · -1.2 ft",
+      "daily_tides_label": "High: 9:51 AM, 10:34 PM; Low: 3:32 AM, 4:20 PM",
+      "weather": "57°F · Chance Light Rain · 12 mph · 26% rain"
+    }
+  ],
+  "tide_events": [
+    {
+      "time": "2026-12-18T05:28:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.639,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-18T11:44:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.238,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-18T17:52:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.077,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-19T00:00:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.085,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-19T06:20:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.052,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-19T12:41:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.813,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-19T18:51:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.117,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-20T00:52:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.024,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-20T07:12:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.537,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-20T13:37:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.302,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-20T19:48:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.267,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-21T01:45:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.87,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-21T08:05:00-05:00",
+      "event_type": "H",
+      "height_ft": 10.056,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-21T14:33:00-05:00",
+      "event_type": "L",
+      "height_ft": -0.239,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-21T20:45:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.498,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-22T02:38:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.635,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-22T08:58:00-05:00",
+      "event_type": "H",
+      "height_ft": 10.566,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-22T15:27:00-05:00",
+      "event_type": "L",
+      "height_ft": -0.751,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-22T21:40:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.778,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-23T03:32:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.349,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-23T09:51:00-05:00",
+      "event_type": "H",
+      "height_ft": 11.016,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-23T16:20:00-05:00",
+      "event_type": "L",
+      "height_ft": -1.18,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2026-12-23T22:34:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.074,
+      "station_id": "8442645"
+    }
+  ],
+  "weather_period_count": 145,
+  "image_generation_mode": "openai_full_post",
+  "image_model": "gpt-image-2",
+  "image_size": "1088x1360",
+  "reel_image_generation_mode": "openai_reel_image",
+  "reel_image_model": "gpt-image-2",
+  "reel_image_size": "1088x1936",
+  "reel_image_final_size": "1080x1920",
+  "art_direction": "stacked pale sky, sea-glass water, and warm sand bands with one tiny sail triangle near the horizon; Visual style profile: papercraft: layered cut-paper shapes, soft paper shadows, subtle fiber texture, rounded handmade edges, and simple coastal paper icons. Weather cue: warm sunny beach day with a soft golden sun disk, bright cream sky, and lightly sparkling sea-glass water. Rotating coastal motif: one tiny lighthouse accent far on the horizon, reduced to a simple cream-and-red shape. Card weather cues: Friday December 18th: sunny; Saturday December 19th: sunny; Sunday December 20th: sunny. Keep all weather, texture, and motif details minimal, quiet, and behind or above the content",
+  "sources": {
+    "tides": "NOAA CO-OPS Data API predictions, interval=hilo",
+    "weather": "National Weather Service hourly forecast API",
+    "beach_rules": "User-provided Marblehead beach preferences in config/beaches.json"
+  },
+  "reel_generated_at": "2026-12-18T09:15:35.576970-05:00",
+  "reel_video_size": "1080x1920",
+  "reel_min_duration_seconds": 60.0,
+  "reel_voice_lead_in_seconds": 0.25,
+  "reel_script_model": "gpt-5.5",
+  "reel_audio_model": "gpt-audio-1.5",
+  "reel_voice_profile": "calm_coast",
+  "reel_voice_profile_label": "Calm coast",
+  "reel_voice": "cedar",
+  "reel_voice_instructions": "Use a calm, intimate, steady delivery with relaxed pacing and a peaceful coastal feel.",
+  "reel_background_bed": true,
+  "reel_wave_audio_placement": "after_voice",
+  "reel_wave_audio": "assets/audio/waves-public-domain.mp3",
+  "reel_wave_audio_source": "Wikimedia Commons File:Waves.ogg by Dsw4, public domain",
+  "reel_wave_audio_url": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+  "reel_burned_captions": true,
+  "reel_caption_overlay": "latest-reel.captions.ass",
+  "reel_caption_overlay_source": "reel_narration",
+  "reel_caption_timing_source": "whisper-1:word",
+  "reel_transcription_model": "whisper-1",
+  "reel_transcription_word_count": 57,
+  "reel_caption_timing_error": null,
+  "reel_draft_narration": "Good morning Marblehead, MA. Here is today's beach outlook. Friday December 18th: Preston Beach, with the best window from 9:00 AM–1:00 PM. Expect around 42 degrees, sunny, wind 6 mph. Tide notes: high tide 5:28 AM, 5:52 PM, low tide 11:44 AM. Weather: Sunny, Partly Cloudy, Mostly Clear; temps 36°F to 43°F; wind 8 mph; rain chance peaks near 11%. Built from NOAA tides and National Weather Service hourly forecast data.",
+  "reel_narration": "Marblehead has a nice calm setup for Friday December 18th. Preston Beach is the pick, especially from 9:00 AM to 1:00 PM, with sunshine, around 42 degrees, and wind at 6 mph. Low tide is 11:44 AM, so it’s a good window for a low-tide walk and tide pools. High tides are 5:28 AM and 5:52 PM.",
+  "reel_caption": "Marblehead has a nice calm setup for Friday December 18th. Preston Beach is the pick, especially from 9:00 AM to 1:00 PM, with sunshine, around 42 degrees, and wind at 6 mph. Low tide is 11:44 AM, so it’s a good window for a low-tide walk and tide pools. High tides are 5:28 AM and 5:52 PM.\n\nVoiceover is AI-generated.",
+  "latest_reel_mp4": "latest-reel.mp4",
+  "latest_reel_audio_mp3": "latest-reel-audio.mp3",
+  "dated_reel_mp4": "assets/tidegram-2026-12-18-20261218091339-reel.mp4",
+  "dated_reel_audio_mp3": "assets/tidegram-2026-12-18-20261218091339-reel-audio.mp3"
+}
