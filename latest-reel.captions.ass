@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,50,&H00FFFFFF,&H00FFFFFF,&H80153046,&H90153046,-1,0,0,0,100,100,0,0,3,4,1,8,92,92,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:02.39,Default,,0,0,0,,Marblehead has a pretty\Nmanageable beach
+Dialogue: 0,0:00:02.39,0:00:04.41,Default,,0,0,0,,day setting up for Saturday\NDecember
+Dialogue: 0,0:00:04.41,0:00:06.09,Default,,0,0,0,,26th.
+Dialogue: 0,0:00:06.09,0:00:07.51,Default,,0,0,0,,If you’re heading to Devereux\NBeach,
+Dialogue: 0,0:00:07.93,0:00:09.71,Default,,0,0,0,,the sweet spot is 11:00 AM
+Dialogue: 0,0:00:09.71,0:00:12.11,Default,,0,0,0,,to 2:30 PM, with sunny weather
+Dialogue: 0,0:00:12.11,0:00:14.41,Default,,0,0,0,,around 43 degrees and a 13
+Dialogue: 0,0:00:14.41,0:00:15.59,Default,,0,0,0,,mph breeze.
+Dialogue: 0,0:00:16.29,0:00:18.51,Default,,0,0,0,,Temperatures run from 36\Ndegrees to
+Dialogue: 0,0:00:18.51,0:00:20.15,Default,,0,0,0,,44 degrees overall.
+Dialogue: 0,0:00:20.81,0:00:23.13,Default,,0,0,0,,High tides are 12:19 AM and
+Dialogue: 0,0:00:23.13,0:00:26.29,Default,,0,0,0,,12:32 PM, with lows at 6:14
+Dialogue: 0,0:00:26.29,0:00:28.47,Default,,0,0,0,,AM and 6:57 PM.
+Dialogue: 0,0:00:29.29,0:00:31.47,Default,,0,0,0,,Paddleboarders, just take it\Neasy in
+Dialogue: 0,0:00:31.47,0:00:32.17,Default,,0,0,0,,that wind.
