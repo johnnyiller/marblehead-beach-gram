@@ -1,0 +1,644 @@
+{
+  "generated_at": "2027-01-02T09:44:18.773579-05:00",
+  "location_name": "Marblehead, MA",
+  "timezone": "America/New_York",
+  "latitude": 42.5051,
+  "longitude": -70.8578,
+  "noaa_station_id": "8442645",
+  "noaa_station_label": "Salem, Salem Harbor, MA",
+  "days_to_forecast": 5,
+  "caption_target_date": "2027-01-02",
+  "caption": "Marblehead, MA beach outlook for Sat Jan 2 🌊☀️\nBest window: 10:30 AM–2:30 PM at Preston.\nLow-tide walk / tide pools. Recommended tide: Low 1:15 PM · 0.6 ft.\nWeather: Mostly Cloudy, Mostly Sunny, Partly Cloudy; temps 34°F to 37°F; wind 12 mph; rain chance peaks near 6%.\nTides: High: 6:53 AM, 7:31 PM; Low: 12:24 AM, 1:15 PM.\n\nBuilt from NOAA tides + NWS hourly weather.\n#MarbleheadMA #NorthShoreMA #BeachWeather #TideWatch",
+  "asset_version": "20270102094418",
+  "latest_jpg": "latest.jpg",
+  "latest_png": "latest.png",
+  "dated_jpg": "assets/tidegram-2027-01-02-20270102094418.jpg",
+  "dated_png": "assets/tidegram-2027-01-02-20270102094418.png",
+  "latest_reel_jpg": "latest-reel.jpg",
+  "latest_reel_png": "latest-reel.png",
+  "dated_reel_jpg": "assets/tidegram-2027-01-02-20270102094418-reel.jpg",
+  "dated_reel_png": "assets/tidegram-2027-01-02-20270102094418-reel.png",
+  "recommendations": [
+    {
+      "date": "2027-01-02",
+      "day_label": "Sat Jan 2",
+      "start": "2027-01-02T10:30:00-05:00",
+      "end": "2027-01-02T14:30:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2027-01-02T13:15:00-05:00",
+      "tide_height_ft": 0.617,
+      "forecast": "Partly Sunny",
+      "temperature_f": 36,
+      "wind_speed_text": "12 mph",
+      "precip_probability": 4,
+      "score": 130.4,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2027-01-02T10:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Mostly Cloudy",
+          "precip_probability": 5,
+          "wind_speed_text": "8 mph"
+        },
+        {
+          "time": "2027-01-02T12:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Mostly Cloudy",
+          "precip_probability": 5,
+          "wind_speed_text": "10 mph"
+        },
+        {
+          "time": "2027-01-02T14:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Partly Sunny",
+          "precip_probability": 4,
+          "wind_speed_text": "12 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2027-01-02T00:24:00-05:00",
+          "height_ft": 0.942,
+          "display_label": "Low 12:24 AM 0.9 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-02T06:53:00-05:00",
+          "height_ft": 9.513,
+          "display_label": "High 6:53 AM 9.5 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2027-01-02T13:15:00-05:00",
+          "height_ft": 0.617,
+          "display_label": "Low 1:15 PM 0.6 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-02T19:31:00-05:00",
+          "height_ft": 8.046,
+          "display_label": "High 7:31 PM 8.0 ft"
+        }
+      ],
+      "window_label": "10:30 AM–2:30 PM",
+      "tide_label_full": "Low 1:15 PM · 0.6 ft",
+      "daily_tides_label": "High: 6:53 AM, 7:31 PM; Low: 12:24 AM, 1:15 PM",
+      "weather": "36°F · Partly Sunny · 12 mph · 4% rain"
+    },
+    {
+      "date": "2027-01-03",
+      "day_label": "Sun Jan 3",
+      "start": "2027-01-03T11:30:00-05:00",
+      "end": "2027-01-03T15:30:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2027-01-03T14:13:00-05:00",
+      "tide_height_ft": 0.654,
+      "forecast": "Sunny",
+      "temperature_f": 37,
+      "wind_speed_text": "15 mph",
+      "precip_probability": 0,
+      "score": 153.1,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2027-01-03T11:00:00-05:00",
+          "temperature_f": 34,
+          "forecast": "Partly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "16 mph"
+        },
+        {
+          "time": "2027-01-03T13:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "16 mph"
+        },
+        {
+          "time": "2027-01-03T15:00:00-05:00",
+          "temperature_f": 37,
+          "forecast": "Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "15 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2027-01-03T01:21:00-05:00",
+          "height_ft": 1.296,
+          "display_label": "Low 1:21 AM 1.3 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-03T07:48:00-05:00",
+          "height_ft": 9.403,
+          "display_label": "High 7:48 AM 9.4 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2027-01-03T14:13:00-05:00",
+          "height_ft": 0.654,
+          "display_label": "Low 2:13 PM 0.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-03T20:29:00-05:00",
+          "height_ft": 7.863,
+          "display_label": "High 8:29 PM 7.9 ft"
+        }
+      ],
+      "window_label": "11:30 AM–3:30 PM",
+      "tide_label_full": "Low 2:13 PM · 0.7 ft",
+      "daily_tides_label": "High: 7:48 AM, 8:29 PM; Low: 1:21 AM, 2:13 PM",
+      "weather": "37°F · Sunny · 15 mph"
+    },
+    {
+      "date": "2027-01-04",
+      "day_label": "Mon Jan 4",
+      "start": "2027-01-04T07:30:00-05:00",
+      "end": "2027-01-04T10:00:00-05:00",
+      "beach_name": "Riverhead Beach",
+      "beach_short_name": "Riverhead",
+      "activity": "High-tide paddle board",
+      "tide_label": "High",
+      "tide_time": "2027-01-04T08:39:00-05:00",
+      "tide_height_ft": 9.312,
+      "forecast": "Sunny",
+      "temperature_f": 34,
+      "wind_speed_text": "12 mph",
+      "precip_probability": 0,
+      "score": 127.8,
+      "note": "Great high-tide paddleboarding spot across from Devereux. Skip it when the tide is low or the wind is up.",
+      "hourly_snapshots": [
+        {
+          "time": "2027-01-04T07:00:00-05:00",
+          "temperature_f": 32,
+          "forecast": "Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "9 mph"
+        },
+        {
+          "time": "2027-01-04T09:00:00-05:00",
+          "temperature_f": 34,
+          "forecast": "Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "12 mph"
+        },
+        {
+          "time": "2027-01-04T10:00:00-05:00",
+          "temperature_f": 35,
+          "forecast": "Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "13 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2027-01-04T02:14:00-05:00",
+          "height_ft": 1.539,
+          "display_label": "Low 2:14 AM 1.5 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-04T08:39:00-05:00",
+          "height_ft": 9.312,
+          "display_label": "High 8:39 AM 9.3 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2027-01-04T15:06:00-05:00",
+          "height_ft": 0.667,
+          "display_label": "Low 3:06 PM 0.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-04T21:21:00-05:00",
+          "height_ft": 7.762,
+          "display_label": "High 9:21 PM 7.8 ft"
+        }
+      ],
+      "window_label": "7:30 AM–10:00 AM",
+      "tide_label_full": "High 8:39 AM · 9.3 ft",
+      "daily_tides_label": "High: 8:39 AM, 9:21 PM; Low: 2:14 AM, 3:06 PM",
+      "weather": "34°F · Sunny · 12 mph"
+    },
+    {
+      "date": "2027-01-05",
+      "day_label": "Tue Jan 5",
+      "start": "2027-01-05T08:00:00-05:00",
+      "end": "2027-01-05T10:30:00-05:00",
+      "beach_name": "Riverhead Beach",
+      "beach_short_name": "Riverhead",
+      "activity": "High-tide paddle board",
+      "tide_label": "High",
+      "tide_time": "2027-01-05T09:27:00-05:00",
+      "tide_height_ft": 9.245,
+      "forecast": "Mostly Sunny",
+      "temperature_f": 36,
+      "wind_speed_text": "7 mph",
+      "precip_probability": 0,
+      "score": 128.0,
+      "note": "Great high-tide paddleboarding spot across from Devereux. Skip it when the tide is low or the wind is up.",
+      "hourly_snapshots": [
+        {
+          "time": "2027-01-05T08:00:00-05:00",
+          "temperature_f": 30,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        },
+        {
+          "time": "2027-01-05T09:00:00-05:00",
+          "temperature_f": 35,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        },
+        {
+          "time": "2027-01-05T10:00:00-05:00",
+          "temperature_f": 36,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2027-01-05T03:03:00-05:00",
+          "height_ft": 1.682,
+          "display_label": "Low 3:03 AM 1.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-05T09:27:00-05:00",
+          "height_ft": 9.245,
+          "display_label": "High 9:27 AM 9.2 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2027-01-05T15:52:00-05:00",
+          "height_ft": 0.67,
+          "display_label": "Low 3:52 PM 0.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-05T22:08:00-05:00",
+          "height_ft": 7.711,
+          "display_label": "High 10:08 PM 7.7 ft"
+        }
+      ],
+      "window_label": "8:00 AM–10:30 AM",
+      "tide_label_full": "High 9:27 AM · 9.2 ft",
+      "daily_tides_label": "High: 9:27 AM, 10:08 PM; Low: 3:03 AM, 3:52 PM",
+      "weather": "36°F · Mostly Sunny · 7 mph"
+    },
+    {
+      "date": "2027-01-06",
+      "day_label": "Wed Jan 6",
+      "start": "2027-01-06T14:00:00-05:00",
+      "end": "2027-01-06T18:00:00-05:00",
+      "beach_name": "Preston Beach",
+      "beach_short_name": "Preston",
+      "activity": "Low-tide walk / tide pools",
+      "tide_label": "Low",
+      "tide_time": "2027-01-06T16:33:00-05:00",
+      "tide_height_ft": 0.664,
+      "forecast": "Mostly Sunny",
+      "temperature_f": 45,
+      "wind_speed_text": "7 mph",
+      "precip_probability": 0,
+      "score": 128.3,
+      "note": "Really pleasant low-tide walk. Strongly prefer this when the tide is out and the weather is decent.",
+      "hourly_snapshots": [
+        {
+          "time": "2027-01-06T14:00:00-05:00",
+          "temperature_f": 45,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "7 mph"
+        },
+        {
+          "time": "2027-01-06T16:00:00-05:00",
+          "temperature_f": 45,
+          "forecast": "Mostly Sunny",
+          "precip_probability": 0,
+          "wind_speed_text": "6 mph"
+        },
+        {
+          "time": "2027-01-06T18:00:00-05:00",
+          "temperature_f": 43,
+          "forecast": "Partly Cloudy",
+          "precip_probability": 1,
+          "wind_speed_text": "7 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2027-01-06T03:47:00-05:00",
+          "height_ft": 1.743,
+          "display_label": "Low 3:47 AM 1.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-06T10:09:00-05:00",
+          "height_ft": 9.204,
+          "display_label": "High 10:09 AM 9.2 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2027-01-06T16:33:00-05:00",
+          "height_ft": 0.664,
+          "display_label": "Low 4:33 PM 0.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-06T22:48:00-05:00",
+          "height_ft": 7.7,
+          "display_label": "High 10:48 PM 7.7 ft"
+        }
+      ],
+      "window_label": "2:00 PM–6:00 PM",
+      "tide_label_full": "Low 4:33 PM · 0.7 ft",
+      "daily_tides_label": "High: 10:09 AM, 10:48 PM; Low: 3:47 AM, 4:33 PM",
+      "weather": "45°F · Mostly Sunny · 7 mph"
+    },
+    {
+      "date": "2027-01-07",
+      "day_label": "Thu Jan 7",
+      "start": "2027-01-07T06:00:00-05:00",
+      "end": "2027-01-07T08:00:00-05:00",
+      "beach_name": "Devereux Picnic Shelter",
+      "beach_short_name": "Picnic Shelter",
+      "activity": "Sit under the Picnic Shelter",
+      "tide_label": "Low",
+      "tide_time": "2027-01-07T04:27:00-05:00",
+      "tide_height_ft": 1.739,
+      "forecast": "Slight Chance Light Rain",
+      "temperature_f": 39,
+      "wind_speed_text": "6 mph",
+      "precip_probability": 15,
+      "score": 184.0,
+      "note": "Rainy or threatening weather day: the only sensible beach move is sitting under the Picnic Shelter.",
+      "hourly_snapshots": [
+        {
+          "time": "2027-01-07T06:00:00-05:00",
+          "temperature_f": 38,
+          "forecast": "Partly Sunny",
+          "precip_probability": 14,
+          "wind_speed_text": "6 mph"
+        },
+        {
+          "time": "2027-01-07T07:00:00-05:00",
+          "temperature_f": 39,
+          "forecast": "Slight Chance Light Rain",
+          "precip_probability": 15,
+          "wind_speed_text": "6 mph"
+        },
+        {
+          "time": "2027-01-07T08:00:00-05:00",
+          "temperature_f": 40,
+          "forecast": "Slight Chance Light Rain",
+          "precip_probability": 17,
+          "wind_speed_text": "6 mph"
+        }
+      ],
+      "alternate_beaches": [],
+      "daily_tides": [
+        {
+          "label": "Low",
+          "time": "2027-01-07T04:27:00-05:00",
+          "height_ft": 1.739,
+          "display_label": "Low 4:27 AM 1.7 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-07T10:48:00-05:00",
+          "height_ft": 9.187,
+          "display_label": "High 10:48 AM 9.2 ft"
+        },
+        {
+          "label": "Low",
+          "time": "2027-01-07T17:10:00-05:00",
+          "height_ft": 0.643,
+          "display_label": "Low 5:10 PM 0.6 ft"
+        },
+        {
+          "label": "High",
+          "time": "2027-01-07T23:24:00-05:00",
+          "height_ft": 7.73,
+          "display_label": "High 11:24 PM 7.7 ft"
+        }
+      ],
+      "window_label": "6:00 AM–8:00 AM",
+      "tide_label_full": "Low 4:27 AM · 1.7 ft",
+      "daily_tides_label": "High: 10:48 AM, 11:24 PM; Low: 4:27 AM, 5:10 PM",
+      "weather": "39°F · Slight Chance Light Rain · 6 mph · 15% rain"
+    }
+  ],
+  "tide_events": [
+    {
+      "time": "2027-01-02T00:24:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.942,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-02T06:53:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.513,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-02T13:15:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.617,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-02T19:31:00-05:00",
+      "event_type": "H",
+      "height_ft": 8.046,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-03T01:21:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.296,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-03T07:48:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.403,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-03T14:13:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.654,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-03T20:29:00-05:00",
+      "event_type": "H",
+      "height_ft": 7.863,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-04T02:14:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.539,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-04T08:39:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.312,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-04T15:06:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.667,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-04T21:21:00-05:00",
+      "event_type": "H",
+      "height_ft": 7.762,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-05T03:03:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.682,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-05T09:27:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.245,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-05T15:52:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.67,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-05T22:08:00-05:00",
+      "event_type": "H",
+      "height_ft": 7.711,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-06T03:47:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.743,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-06T10:09:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.204,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-06T16:33:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.664,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-06T22:48:00-05:00",
+      "event_type": "H",
+      "height_ft": 7.7,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-07T04:27:00-05:00",
+      "event_type": "L",
+      "height_ft": 1.739,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-07T10:48:00-05:00",
+      "event_type": "H",
+      "height_ft": 9.187,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-07T17:10:00-05:00",
+      "event_type": "L",
+      "height_ft": 0.643,
+      "station_id": "8442645"
+    },
+    {
+      "time": "2027-01-07T23:24:00-05:00",
+      "event_type": "H",
+      "height_ft": 7.73,
+      "station_id": "8442645"
+    }
+  ],
+  "weather_period_count": 145,
+  "image_generation_mode": "openai_full_post",
+  "image_model": "gpt-image-2",
+  "image_size": "1088x1360",
+  "reel_image_generation_mode": "openai_reel_image",
+  "reel_image_model": "gpt-image-2",
+  "reel_image_size": "1088x1936",
+  "reel_image_final_size": "1080x1920",
+  "art_direction": "a polished top coastal band with granite-gray shoreline, muted teal water layers, cream sky, soft sun, and one tiny distant sail; no town, church, houses, or large focal sailboat; Visual style profile: risograph coast: muted two- or three-ink risograph texture, tiny registration offsets, simple blocky coastal shapes, limited spot color, and crisp readable typography. Weather cue: relaxed cloudy coast with layered off-white and blue-gray cloud cutouts, muted sun glow, and calm water. Rotating coastal motif: a weathered dinghy shape pulled high on the sand, simplified and quiet. Card weather cues: Saturday January 2nd: cloudy; Sunday January 3rd: sunny; Monday January 4th: sunny. Keep all weather, texture, and motif details minimal, quiet, and behind or above the content",
+  "sources": {
+    "tides": "NOAA CO-OPS Data API predictions, interval=hilo",
+    "weather": "National Weather Service hourly forecast API",
+    "beach_rules": "User-provided Marblehead beach preferences in config/beaches.json"
+  },
+  "reel_generated_at": "2027-01-02T09:45:58.522297-05:00",
+  "reel_video_size": "1080x1920",
+  "reel_min_duration_seconds": 60.0,
+  "reel_voice_lead_in_seconds": 0.25,
+  "reel_script_model": "gpt-5.5",
+  "reel_audio_model": "gpt-audio-1.5",
+  "reel_voice_profile": "cloudy_coast",
+  "reel_voice_profile_label": "Cloudy coast",
+  "reel_voice": "sage",
+  "reel_voice_instructions": "Use a smooth, mellow, lightly optimistic delivery with relaxed pacing and clear practical emphasis.",
+  "reel_background_bed": true,
+  "reel_wave_audio_placement": "after_voice",
+  "reel_wave_audio": "assets/audio/waves-public-domain.mp3",
+  "reel_wave_audio_source": "Wikimedia Commons File:Waves.ogg by Dsw4, public domain",
+  "reel_wave_audio_url": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+  "reel_burned_captions": true,
+  "reel_caption_overlay": "latest-reel.captions.ass",
+  "reel_caption_overlay_source": "reel_narration",
+  "reel_caption_timing_source": "whisper-1:word",
+  "reel_transcription_model": "whisper-1",
+  "reel_transcription_word_count": 49,
+  "reel_caption_timing_error": null,
+  "reel_draft_narration": "Good morning Marblehead, MA. Here is today's beach outlook. Saturday January 2nd: Preston Beach, with the best window from 10:30 AM–2:30 PM. Expect around 36 degrees, sunny, wind 12 mph. Tide notes: high tide 6:53 AM, 7:31 PM, low tide 12:24 AM, 1:15 PM. Weather: Mostly Cloudy, Mostly Sunny, Partly Cloudy; temps 34°F to 37°F; wind 12 mph; rain chance peaks near 6%. Built from NOAA tides and National Weather Service hourly forecast data.",
+  "reel_narration": "A soft, chilly beach day for Marblehead on Saturday January 2nd. Preston Beach looks best from 10:30 AM to 2:30 PM, especially if you’re up for a low-tide walk or a little tide-pool poking. It’s around 36 degrees, partly sunny, with wind at 12 mph, so bundle up. Low tide is 1:15 PM, with highs at 6:53 AM and 7:31 PM.",
+  "reel_caption": "A soft, chilly beach day for Marblehead on Saturday January 2nd. Preston Beach looks best from 10:30 AM to 2:30 PM, especially if you’re up for a low-tide walk or a little tide-pool poking. It’s around 36 degrees, partly sunny, with wind at 12 mph, so bundle up. Low tide is 1:15 PM, with highs at 6:53 AM and 7:31 PM.\n\nVoiceover is AI-generated.",
+  "latest_reel_mp4": "latest-reel.mp4",
+  "latest_reel_audio_mp3": "latest-reel-audio.mp3",
+  "dated_reel_mp4": "assets/tidegram-2027-01-02-20270102094418-reel.mp4",
+  "dated_reel_audio_mp3": "assets/tidegram-2027-01-02-20270102094418-reel-audio.mp3"
+}
